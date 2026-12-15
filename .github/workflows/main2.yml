@@ -11,7 +11,7 @@ jobs:
 
     env:
       ARCH: arm64
-      DEFCONFIG: vendor/ingres_defconfig   # <-- change this
+      DEFCONFIG: arc/arm64/configs/vendor/ingres_defconfig   # <-- change this
 
     steps:
       - name: Checkout source
